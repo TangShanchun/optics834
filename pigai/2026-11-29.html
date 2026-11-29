@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<title>834 光学 · 错题重做复核（第三批，收尾）· 2026-11-29（Asia/Singapore）</title>
+<style>
+:root{--ink:#1d2433;--sub:#5b6577;--line:#dfe3ea;--bg:#f4f6f9;--card:#fff;--pri:#1f3a5f;
+--g:#2e9d5b;--gbg:#e3f5ea;--a:#d98a00;--abg:#fff3d6;--r:#d64545;--rbg:#fde6e6;--n:#8a93a3;--nbg:#eef0f3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:16px;line-height:1.65}
+body{overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 56px}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:10px 0 10px;border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav a{display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 14px;border-radius:10px;text-decoration:none;
+  font-weight:600;font-size:15px;border:1px solid var(--line);background:#fff;color:var(--pri)}
+.nav a.primary{background:var(--pri);color:#fff;border-color:var(--pri)}
+.nav a:active{opacity:.85}
+h1.page{font-size:22px;margin:16px 0 4px;color:var(--pri);line-height:1.35}
+.meta{color:var(--sub);font-size:14px;margin:0 0 8px}
+article h1{font-size:22px;color:var(--pri);line-height:1.35;margin:18px 0 10px}
+article h2{font-size:19px;color:var(--pri);margin:28px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+article h2:first-child{border-top:0;padding-top:0}
+article h3{font-size:17px;margin:20px 0 8px;color:var(--ink)}
+article p{margin:0 0 12px}
+article ul,article ol{margin:0 0 14px;padding-left:1.4em}
+article li{margin:0 0 6px}
+article li>ul,article li>ol{margin:8px 0 4px}
+article hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+article strong{font-weight:650}
+article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9em;background:var(--nbg);padding:.1em .35em;border-radius:4px}
+article blockquote{margin:0 0 14px;padding:8px 14px;border-left:3px solid var(--pri);
+  background:#fff;border-radius:0 10px 10px 0;color:var(--sub)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.table-wrap table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.5}
+.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:left}
+.table-wrap thead th{background:#e8eef7;color:var(--pri);font-weight:650;white-space:nowrap;border-bottom:1px solid #cfd8e6}
+.table-wrap td:first-child{white-space:nowrap}
+.table-wrap tbody tr:last-child td{border-bottom:0}
+.table-wrap tbody tr:nth-child(even){background:#fafbfd}
+.katex{font-size:1.05em}
+.katex-display{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;max-width:100%;padding:4px 0}
+.cards{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+a.card{display:block;background:var(--card);border-radius:14px;padding:14px 16px;
+  text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.05);
+  border:1px solid transparent}
+a.card:active,a.card:focus-visible{border-color:var(--pri)}
+.card .when{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:6px}
+.card .date{font-size:18px;font-weight:700;color:var(--pri)}
+.card .dow{font-size:14px;color:var(--sub)}
+.card .sum{margin:0;font-size:15px;color:var(--ink);line-height:1.6}
+.empty{color:var(--sub);margin-top:24px}
+.foot{font-size:13px;color:var(--sub);text-align:center;margin-top:28px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function go() {
+    if (typeof renderMathInElement !== "function") { setTimeout(go, 50); return; }
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$$", right: "$$", display: true}
+      ],
+      throwOnError: false,
+      ignoredTags: ["script","noscript","style","textarea","pre","code"]
+    });
+  }
+  go();
+});
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <nav class="nav">
+    <a href="./">← 批改记录</a>
+    <a href="../">刷题表</a>
+  </nav>
+</header>
+<p class="meta">2026年11月29日 星期日</p>
+<article>
+<h1>834 光学 · 错题重做复核（第三批，收尾）· 2026-11-29（Asia/Singapore）</h1>
+<ul>
+<li>材料：1 份 PDF（4 页），错题本「834 光学 · 错题本（11.20–11.24）」最后部分，<strong>没有红笔自批</strong>，是重做，不是新题。</li>
+<li><p>内容识别：</p>
+<ul>
+<li>第 1 页：错题本第 18 题 = 11-22 的 <strong>例1.14</strong>（上次 PDF 里缺的那一题）。</li>
+<li>第 2–4 页：11-24 的 3 题 = 第 19 题 <strong>例2.8</strong>、第 20 题 <strong>例2.14</strong>、第 21 题 <strong>选5</strong>。</li>
+<li>到这里，错题本 11-20～11-24 的 21 题（11-20 共 12、11-21 共 3、11-22 共 3、11-24 共 3）已经全部拿到。</li>
+</ul>
+</li>
+<li>Sean 说，没有重做的题（例4.1(2)、填7、选1 等）已经让讲题老师讲过、订正过了。这三道我没有看到他自己重做的过程，所以下面标为「已讲，待复测」，不算「已掌握」。</li>
+<li>对照原分析：<code>2026-11-22.md</code>（例1.14）、<code>2026-11-24.md</code>（例2.8、例2.14、选5）、<code>2026-11-28.md</code>。</li>
+</ul>
+<hr>
+<h2>一、重做题目清单</h2>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>原日期</th><th>题号（《光学指导》）</th><th>原问题</th><th>这次情况</th><th>结论</th></tr></thead><tbody><tr><td>18</td><td>11-22</td><td>第1章 例1.14</td><td>跳过第一次平面折射，把 \(6+3+4=13\,\mathrm{cm}\) 直接当物距；没判全反射；没用虚物</td><td>先判全反射（\(45^\circ&gt;i_c=\arcsin\tfrac23\approx41.8^\circ\)，并说明光密→光疏），三次成像：\(s_1'=-9\to s_2=16,\ s_2'=160\to s_3=-120,\ s_3'=24\,\mathrm{cm}\)，\(V=1\times(-15)\times\tfrac15=-3\)，\(y'=-3\,\mathrm{mm}\)</td><td><strong>已掌握</strong></td></tr><tr><td>19</td><td>11-24</td><td>第2章 例2.8</td><td>(1) 其实是对的却自判为错；(2) 通解带了 ±</td><td>(1) 对（\(I=\tfrac12I_0[1+\cos(\tfrac{2\pi}\lambda(n-1)d)]\)）；(2) \(d=\pm\tfrac{(2k+1)\lambda}{2(n-1)}\) <strong>仍带 ±</strong></td><td><strong>基本掌握，仍有小问题</strong></td></tr><tr><td>20</td><td>11-24</td><td>第2章 例2.14</td><td>只写 \(2nh\cos r\)，漏半波损失；没解释为何无条纹</td><td>\(\Delta L=2en\cos r+\delta\)；\(e\ll\lambda\Rightarrow\Delta L\approx\delta\)，光程差为常量，无条纹</td><td><strong>基本掌握</strong>（接近已掌握，缺最后一句物理结论）</td></tr><tr><td>21</td><td>11-24</td><td>第2章 自测 选5</td><td>选了 AB（口诀「振动方向必须共向」太绝对）</td><td>直接写出 <strong>ADE</strong>（正确），<strong>没有写理由</strong></td><td><strong>答案对，掌握情况无法确认</strong></td></tr></tbody></table></div>
+<p><strong>统计：4 题里 已掌握 1（例1.14）；基本掌握 2（例2.8、例2.14）；答案对但看不出理由 1（选5）；没有新的概念性错误。</strong></p>
+<hr>
+<h2>二、逐题对比</h2>
+<p><strong>18 例1.14（11-22 最大的缺口 → 已补上）</strong></p>
+<ul>
+<li><p>上次的三个问题这次全部改掉：</p>
+<ol>
+<li>第一面平面折射：\(\tfrac{1.5}{s_1'}+\tfrac16=0\Rightarrow s_1'=-9\,\mathrm{cm}\)，\(V_1=1\)。</li>
+<li>全反射先判：\(\sin i_c=\tfrac1{1.5}=\tfrac23\approx0.667&lt;\sin45^\circ\approx0.707\)，他把 \(\tfrac{\sqrt2}2=\tfrac{3\sqrt2}6&gt;\tfrac46\) 写成了比较式，还说明了「光密到光疏」这个条件。</li>
+<li>虚物：\(s_3=\overline{DO}-s_2'=40-160=-120\,\mathrm{cm}\)，\(\tfrac1{s_3'}-\tfrac1{120}=\tfrac1{30}\Rightarrow s_3'=24\,\mathrm{cm}\)，\(V_3=\tfrac15\)。</li>
+</ol>
+</li>
+<li>我自己核算：\(s_2=9+3+4=16\)；\(\tfrac1{s_2'}+\tfrac{1.5}{16}=\tfrac{1-1.5}{-5}=0.1\Rightarrow s_2'=160\,\mathrm{cm}\)；\(f=30\,\mathrm{cm}\)。全部与书一致。</li>
+<li>唯一值得留意的是结论措辞：他写「倒立放大实像，像高 3 mm」。\(V=-3\) 是相对于「展开后的等效水平物」的倒立；书上以原物为参照（45° 反射已经使等效物倒了一次），结论是「正立、放大、实像」。考场建议写成：「\(V=-3\)，像在薄透镜右侧 24 cm，高 3 mm，实像；相对于等效水平物倒立，相对于原物（计入 45° 反射）为正立」，两个参照都写，就不会因为措辞扣分。</li>
+<li>这一题是 2026 大6s、选9 的综合版，现在可以认为<strong>复合元件逐次成像这条线已经打通</strong>（11-22 的薄弱点已修复）。</li>
+</ul>
+<p><strong>19 例2.8（等价式 → 已不再误判；通解仍带 ±）</strong></p>
+<ul>
+<li>(1)：这次没有再把 \(\tfrac12I_0[1+\cos\ldots]\) 当成错的，直接用光强叠加法得 \(I_0=4I_1\)，\(I=\tfrac12I_0[1+\cos(\tfrac{2\pi}\lambda(n-1)d)]\)，和书上的 \(I_0\cos^2[\tfrac\pi\lambda(n-1)d]\) 等价。11-24 的「等价式识别」问题已解决。</li>
+<li>(2)：\(d=\pm\tfrac{(2k+1)\lambda}{2(n-1)}\)，<strong>同一处再次带 ±</strong>。玻璃厚度 \(d&gt;0\)，应写成 \(d=(k+\tfrac12)\tfrac\lambda{n-1}\ (k=0,1,2,\ldots)\)，第一个暗点是 \(d=\tfrac\lambda{2(n-1)}\)。这是 11-24 就指出过的点，没有改掉。</li>
+<li>条纹移动方向：他口头判断「S₂ 前加玻璃片 → S₂ 光程变大 → 条纹向下移（朝 S₂ 一侧）」，<strong>方向对</strong>（与 11-28 例2.7(3) 的正确结论一致）。但代数符号还是不严谨：他写 \(\Delta L'=t\tfrac{x+\Delta x}{D}=\ldots+(n-1)d\)，则 \(\Delta x=+\tfrac{D(n-1)d}{t}&gt;0\)，却同时写「故 \(\Delta x&lt;0\)」，两者互相矛盾。这是 11-28 例2.7(3)「移动量」和「移动方向」混用的同一个问题，口头会判断，式子还没有统一。</li>
+<li>建议统一写法：条纹位置 \(x_k=\tfrac Dt[k\lambda-(n-1)d]\)，移动量 \(\Delta x=-\tfrac Dt(n-1)d\)（负号 = 向 S₂ 一侧）。</li>
+</ul>
+<p><strong>20 例2.14（半波损失 → 已补上）</strong></p>
+<ul>
+<li>这次公式带上了 \(+\delta\)，并且写出「\(e\ll\lambda\) 时 \(\Delta L\approx\delta\) 是常量，所以看不到条纹」。11-24 的两个问题（漏半波损失、没解释无条纹）都改掉了，和书上答案一致。</li>
+<li>小补充：「不会发生薄膜等倾干涉」的说法不准确，<strong>干涉仍然发生，只是光程差处处相同</strong>：\(\delta=\lambda/2\) 时整片膜均匀暗（肥皂泡破裂前发黑，对应 2026 选3、2024 选1），\(\delta=0\) 时均匀亮。考试里把这句写上更稳。</li>
+</ul>
+<p><strong>21 选5（ADE）</strong></p>
+<ul>
+<li>答案正确：A（频率严格相等）、D（振动方向有平行分量即可）、E（观察时间内 \(\langle\cos\Delta\varphi\rangle\ne0\)）。B（必须共向）错在「必须」，C（振幅相等）不是必要条件，只影响可见度。</li>
+<li>他只写了答案，没写每个选项的理由，所以这次<strong>看不出是真正理解了「有平行分量」，还是只记住了答案</strong>。这类辨析题（2022 选4、2026 选6）常换说法，建议自己再造一个变式验证：例如「两束互相垂直的线偏振光能否干涉？」答：不能直接干涉（无平行分量）；若放一个与两者成 45° 的检偏器，就能得到干涉条纹。</li>
+</ul>
+<hr>
+<h2>三、知识点掌握度（更新后）</h2>
+<div class="table-wrap"><table><thead><tr><th>等级</th><th>知识点</th><th>证据</th></tr></thead><tbody><tr><td><strong>掌握好</strong></td><td>复合元件逐次成像：平面折射 + 球面折射 + 薄透镜，含虚物 \(s&lt;0\)</td><td>例1.14：三次成像全对，\(s_3=-120,\ s_3'=24,\ V=-3\)</td></tr><tr><td><strong>掌握好</strong></td><td>全反射判定（\(i&gt;i_c\) 且光密→光疏）</td><td>例1.14：两个条件都写出来了</td></tr><tr><td><strong>掌握好</strong></td><td>双光束干涉光强表达式与等价形式</td><td>例2.8(1)</td></tr><tr><td><strong>掌握好</strong></td><td>薄膜干涉 \(\Delta L=2nh\cos r+\delta\)、\(h\ll\lambda\) 的定性结论</td><td>例2.14</td></tr><tr><td><strong>一般般</strong></td><td>通解的物理约束（\(d&gt;0\) 不带 ±）</td><td>例2.8(2) 第二次仍带 ±</td></tr><tr><td><strong>一般般</strong></td><td>「移动量」与「移动方向」的符号统一</td><td>例2.8：口头方向对，\(\Delta x&lt;0\) 与 \(+\tfrac{D(n-1)d}{t}\) 矛盾（同 11-28 例2.7(3)）</td></tr><tr><td><strong>一般般</strong></td><td>相干条件的精确表述（ADE）</td><td>选5 答案对，但没有写理由，无法确认</td></tr><tr><td><strong>模糊</strong></td><td>结论里「正立/倒立」的参照物（等效物 vs 原物）</td><td>例1.14 的最后一句</td></tr><tr><td><strong>薄弱</strong></td><td>仍然是 11-27 的三项：例4.1(2) sin→cos 后相位统一、填7 的 \(1/s'\) 代数（\(s'=-R,\ V=4/3\)）、选1 色散→偏向角（应选 C）</td><td>已讲，未复测</td></tr></tbody></table></div>
+<hr>
+<h2>四、更新后的薄弱点清单（11-20 ～ 11-29）</h2>
+<div class="table-wrap"><table><thead><tr><th>点</th><th>当前状态</th></tr></thead><tbody><tr><td>符号法则（实物/虚物、平面折射）</td><td><strong>已掌握</strong>（例1.3、例1.6、计4、例1.14）</td></tr><tr><td>审题漏界面 / 复合元件逐次成像（例1.6、例1.14）</td><td><strong>已掌握</strong>（本次修复）</td></tr><tr><td>全反射判定、多次全反射（计2）</td><td><strong>基本掌握</strong>（例1.14 判定对；计2 起手仍会乱套公式）</td></tr><tr><td>单位收尾、度↔弧度</td><td><strong>已掌握</strong>（例1.11、例2.5）</td></tr><tr><td>平行板像移、视深</td><td><strong>已掌握</strong> / 基本掌握（填2 只背公式）</td></tr><tr><td>局部插片 vs 全浸没、含色散白光零级</td><td>基本掌握，<strong>移动方向符号</strong>未统一（例2.7(3)、例2.8）</td></tr><tr><td>联立消元反号（例1.10）</td><td>基本掌握（过程仍未看到）</td></tr><tr><td>半波损失项（例2.14）</td><td><strong>已掌握</strong>（本次修复）</td></tr><tr><td>例2.8(2) 通解 \(d&gt;0\)，不带 ±</td><td><strong>仍有小问题</strong>（第二次出现）</td></tr><tr><td>相干条件 ADE（选5）</td><td>答案对，<strong>理由未验证</strong></td></tr><tr><td>例4.1(2) 左/右旋</td><td><strong>已讲，待复测</strong>（11-27 仍错）</td></tr><tr><td>填7 球心放大率 \(s'=-R,\ V=4/3\)</td><td><strong>已讲，待复测</strong>（11-27 仍错，代数问题）</td></tr><tr><td>选1 色散→偏向角（选 C，\(n=c/v\)）</td><td><strong>已讲，待复测</strong>（11-27 仍错）</td></tr><tr><td>填3 漏「入射方向」、填2 只背公式、计2 起手乱用公式</td><td>基本掌握，小问题</td></tr><tr><td>选2（\(v_1/v_2\) 下标）</td><td>未单独复测（错题本没有收）</td></tr></tbody></table></div>
+<hr>
+<h2>五、教材缺答案 / 有误</h2>
+<ul>
+<li><strong>例1.14</strong>：书上最后的文字（「正立」）和算式 \(y'=V\cdot y=-3\,\mathrm{mm}\) 看上去矛盾，原因是参照物不同（见上）。数值部分（\(s_3'=24\,\mathrm{cm},\ |y'|=3\,\mathrm{mm}\)）都对。</li>
+<li><strong>例2.8</strong>：书上只给了 \(I_0\cos^2[\tfrac\pi\lambda(n-1)d]\)，没有给光强叠加形式；两种写法等价。\(d=(k+\tfrac12)\tfrac\lambda{n-1}\) 与书一致。</li>
+<li><strong>选5</strong>：书上答案 A、D、E 正确。</li>
+<li><strong>例2.14</strong>：书上答案正确。</li>
+</ul>
+<hr>
+<h2>六、与真题对应</h2>
+<div class="table-wrap"><table><thead><tr><th>点</th><th>真题</th><th>备注</th></tr></thead><tbody><tr><td>棱镜全反射 + 复合逐次成像</td><td><strong>2026 选9、2021 选4</strong>（全反射）、<strong>2026 大6s</strong>、2025 大4</td><td>例1.14 已打通</td></tr><tr><td>杨氏插片光强 / 条纹移动方向</td><td><strong>2022 大1、2019 大5、2017 大4</strong></td><td>通解 \(d&gt;0\)、移动方向符号还要再扣</td></tr><tr><td>薄膜厚度趋零变暗</td><td>2015 选9、<strong>2026 选3</strong>、2024 选1</td><td>已稳，补一句「均匀暗场」</td></tr><tr><td>相干条件辨析</td><td>2022 选4、2026 选6、2015 选5、2018 选4</td><td>选5 要再用变式验证</td></tr></tbody></table></div>
+<hr>
+<h2>七、建议（距 12-20 考试还有 21 天）</h2>
+<ol>
+<li><p><strong>本批 4 题里只留两个小尾巴：</strong></p>
+<ul>
+<li>例2.8(2)：把 \(\pm\) 划掉，写成 \(d=(k+\tfrac12)\tfrac\lambda{n-1}\)。</li>
+<li>例2.8 / 例2.7(3)：条纹移动一律写成 \(x_k=\tfrac Dt[k\lambda-(n-1)d]\)，负号表示向放玻璃片的那条缝一侧移动。</li>
+</ul>
+</li>
+<li><strong>选5 再验证一次</strong>：不看答案，写出 A–E 每个选项为什么对/错（各一句），再回答「两束线偏振光互相垂直，能不能干涉？」。</li>
+<li><strong>把三道「已讲，待复测」的题安排到这两三天里重做</strong>（不看答案，每道 5 分钟）：例4.1(2)、填7、选1。它们都对应真题（2022 选6、2026 大6s、2021/2026 的色散选择题）。做完发给我，我再核对是不是真的改掉了。</li>
+<li>错题本的重做到这里基本结束，剩下的时间建议转向<strong>新题</strong>，尤其第 2 章后半部分（等倾、等厚、牛顿环、迈克尔逊、F-P）和衍射、偏振章节，这些是 834 每年必考、而目前还没有做过的内容。</li>
+</ol>
+
+</article>
+<p class="foot">进度仍保存在刷题表所在浏览器里；这份分析只是记录。</p>
+
+</div>
+</body>
+</html>
