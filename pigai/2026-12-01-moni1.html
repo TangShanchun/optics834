@@ -101,10 +101,10 @@ document.addEventListener("DOMContentLoaded", function() {
 </ul>
 <hr>
 <h2>一、成绩总览</h2>
-<div class="table-wrap"><table><thead><tr><th>部分</th><th>得分 / 满分</th><th>说明</th></tr></thead><tbody><tr><td>选择题（10 题）</td><td><strong>40 / 50</strong></td><td>错 2 题：选3、选10</td></tr><tr><td>大1 偏振（正交尼科尔 + 1/4 波片）</td><td><strong>0 / 20</strong></td><td>空白</td></tr><tr><td>大2 杨氏双缝</td><td><strong>15 / 20</strong></td><td>(1) 10 分；(2) 方法对、结果算错，5 分</td></tr><tr><td>大3 四姑娘山日照金山</td><td><strong>0 / 20</strong></td><td>空白</td></tr><tr><td>大4 单球面折射</td><td><strong>20 / 20</strong></td><td>全对</td></tr><tr><td>大5 波晶片</td><td><strong>16 / 20</strong></td><td>(1) 8/10；(2) 8/10</td></tr><tr><td><strong>总分</strong></td><td><strong>91 / 150</strong></td><td>= 60.7%（试卷本身就是 150 分制，不用换算）</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>部分</th><th>得分 / 满分</th><th>说明</th></tr></thead><tbody><tr><td>选择题（10 题）</td><td><strong>40 / 50</strong></td><td>错 2 题：选3、选10</td></tr><tr><td>大1 偏振（正交尼科尔 + 1/4 波片）</td><td><strong>0 / 20</strong></td><td>空白</td></tr><tr><td>大2 杨氏双缝</td><td><strong>15 / 20</strong></td><td>(1) 10 分；(2) 方法对、结果算错，5 分</td></tr><tr><td>大3 四姑娘山日照金山</td><td><strong>0 / 20</strong></td><td>空白</td></tr><tr><td>大4 单球面折射</td><td><strong>20 / 20</strong></td><td>全对</td></tr><tr><td>大5 波晶片</td><td><strong>18 / 20</strong></td><td>(1) 10/10；(2) 8/10</td></tr><tr><td><strong>总分</strong></td><td><strong>93 / 150</strong></td><td>= 62.0%（试卷本身就是 150 分制，不用换算）</td></tr></tbody></table></div>
 <ul>
-<li>丢分结构：<strong>两道整题空白共 40 分</strong>（都是记忆型：偏振+波片、日常光学现象）；选择题错 10 分（迈克尔逊光强、F-P 锐度）；大题里的计算/细节丢 9 分（大2 的 D、大5 的相位与单位）。</li>
-<li>若大1、大3 拿到一半分，总分约 111/150；全拿则 131/150。距离「专业课 120 分以上」的目标，<strong>主要差在记忆型题目，不是计算能力</strong>。</li>
+<li>丢分结构：<strong>两道整题空白共 40 分</strong>（都是记忆型：偏振+波片、日常光学现象）；选择题错 10 分（迈克尔逊光强、F-P 锐度）；大题里的计算/细节丢 7 分（大2 的 D、大5 的单位）。</li>
+<li>若大1、大3 拿到一半分，总分约 113/150；全拿则 133/150。距离「专业课 120 分以上」的目标，<strong>主要差在记忆型题目，不是计算能力</strong>。</li>
 </ul>
 <hr>
 <h2>二、逐题批改</h2>
@@ -138,11 +138,11 @@ document.addEventListener("DOMContentLoaded", function() {
 <p>标答（书上写法）不严谨：「光的散射…大气层看作均匀介质沿直线传播」「蓝紫光…被反射和吸收」都不准确。我按物理实质写了一份参考答案，见第五节。</p>
 <h3>大4 单球面折射 — 20/20</h3>
 <p>\(\dfrac{n_2}{s'}+\dfrac{n_1}{s}=\dfrac{n_2-n_1}{r}\)，\(n_1=1,\ s=50,\ s'=100,\ r=25\)：\(\dfrac{n_2}{100}+\dfrac1{50}=\dfrac{n_2-1}{25}\Rightarrow n_2+2=4n_2-4\Rightarrow n_2=\mathbf2\)。✓</p>
-<h3>大5 波晶片 — 16/20</h3>
-<p><strong>(1) 8/10。</strong></p>
+<h3>大5 波晶片 — 18/20</h3>
+<p><strong>(1) 10/10。</strong></p>
 <ul>
 <li>\(L_o=n_od=1.5426\times0.85=1.31121\ \mathrm{mm}\) ✓；\(L_e=n_ed=1.5554\times0.85=1.32209\ \mathrm{mm}\) ✓；\(\Delta L=0.01088\ \mathrm{mm}=10.88\ \mu\mathrm{m}\) ✓（6 分）。</li>
-<li>题目只问「光程及光程差」，但标答还给了相位差，我按标答扣 2 分。<strong>相位差 \(\delta=\dfrac{2\pi\Delta L}{\lambda}=2\pi\times\dfrac{10880}{546.1}=2\pi\times19.92\approx\mathbf{125\ rad}\)</strong>（勘误确认，标答的 113 错）。顺带：19.92 ≈ 20，说明这块晶片厚度已接近一个整数波的全波片，作为 1/4 波片完全不能用，题 (2) 才要算薄的。</li>
+<li>题目只问「光程及光程差」，没要求相位差，不扣分（补充供参考）。<strong>相位差 \(\delta=\dfrac{2\pi\Delta L}{\lambda}=2\pi\times\dfrac{10880}{546.1}=2\pi\times19.92\approx\mathbf{125\ rad}\)</strong>（勘误确认，标答的 113 错）。顺带：19.92 ≈ 20，说明这块晶片厚度已接近一个整数波的全波片，作为 1/4 波片完全不能用，题 (2) 才要算薄的。</li>
 </ul>
 <p><strong>(2) 8/10。</strong></p>
 <ul>
@@ -179,7 +179,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </ul>
 <hr>
 <h2>四、掌握度分析</h2>
-<div class="table-wrap"><table><thead><tr><th>等级</th><th>知识点</th><th>证据</th></tr></thead><tbody><tr><td><strong>掌握好</strong></td><td>单球面折射成像公式（大4）</td><td>一次代入，20/20</td></tr><tr><td><strong>掌握好</strong></td><td>杨氏间距公式、两次测量求 λ（大2(1)）</td><td>方法与结果都对</td></tr><tr><td><strong>掌握好</strong></td><td>光程概念（选2）、夫琅禾费单缝（选5）、布儒斯特角（选7）</td><td>推理完整 / 答案对</td></tr><tr><td><strong>掌握好</strong></td><td>光的粒子性：康普顿效应、光电效应分类（选1、选8）</td><td>正确</td></tr><tr><td><strong>一般般</strong></td><td>双折射晶体：光程、光程差、1/4 波片最小厚度（大5）</td><td>方法和数值都对，但漏相位差、最后单位写错</td></tr><tr><td><strong>一般般</strong></td><td>杨氏 + 偏振片的定量分析（选4）</td><td>结论对，\(A_2=A/2\) 错</td></tr><tr><td><strong>一般般</strong></td><td>解题收尾：验算与单位（大2(2)、大5(2)）</td><td>D=0.61 m 一回代就能发现错；0.011 μm 与前面矛盾（与 11-20 以来的问题一致）</td></tr><tr><td><strong>模糊</strong></td><td>波片厚度公式、波片对偏振态的影响（选6、选9）</td><td>两题都写「忘了」，靠排除/半记忆答对</td></tr><tr><td><strong>模糊</strong></td><td>迈克尔逊干涉仪光强（分束器的两次分光）（选3）</td><td>忽略第二次分束，违反能量守恒</td></tr><tr><td><strong>不熟悉</strong></td><td>F-P 干涉仪：锐度/半值宽度的区分（选10）</td><td>公式记反：把半值宽度当锐度</td></tr><tr><td><strong>薄弱</strong></td><td>正交偏振片间插波片的强度计算（大1）</td><td>空白；上一阶段偏振部分（例4.1 左右旋）也没完全过关</td></tr><tr><td><strong>薄弱</strong></td><td>日常光学现象的解释（大3）</td><td>空白，没有可用的答题框架</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>等级</th><th>知识点</th><th>证据</th></tr></thead><tbody><tr><td><strong>掌握好</strong></td><td>单球面折射成像公式（大4）</td><td>一次代入，20/20</td></tr><tr><td><strong>掌握好</strong></td><td>杨氏间距公式、两次测量求 λ（大2(1)）</td><td>方法与结果都对</td></tr><tr><td><strong>掌握好</strong></td><td>光程概念（选2）、夫琅禾费单缝（选5）、布儒斯特角（选7）</td><td>推理完整 / 答案对</td></tr><tr><td><strong>掌握好</strong></td><td>光的粒子性：康普顿效应、光电效应分类（选1、选8）</td><td>正确</td></tr><tr><td><strong>一般般</strong></td><td>双折射晶体：光程、光程差、1/4 波片最小厚度（大5）</td><td>方法和数值都对，最后单位写错</td></tr><tr><td><strong>一般般</strong></td><td>杨氏 + 偏振片的定量分析（选4）</td><td>结论对，\(A_2=A/2\) 错</td></tr><tr><td><strong>一般般</strong></td><td>解题收尾：验算与单位（大2(2)、大5(2)）</td><td>D=0.61 m 一回代就能发现错；0.011 μm 与前面矛盾（与 11-20 以来的问题一致）</td></tr><tr><td><strong>模糊</strong></td><td>波片厚度公式、波片对偏振态的影响（选6、选9）</td><td>两题都写「忘了」，靠排除/半记忆答对</td></tr><tr><td><strong>模糊</strong></td><td>迈克尔逊干涉仪光强（分束器的两次分光）（选3）</td><td>忽略第二次分束，违反能量守恒</td></tr><tr><td><strong>不熟悉</strong></td><td>F-P 干涉仪：锐度/半值宽度的区分（选10）</td><td>公式记反：把半值宽度当锐度</td></tr><tr><td><strong>薄弱</strong></td><td>正交偏振片间插波片的强度计算（大1）</td><td>空白；上一阶段偏振部分（例4.1 左右旋）也没完全过关</td></tr><tr><td><strong>薄弱</strong></td><td>日常光学现象的解释（大3）</td><td>空白，没有可用的答题框架</td></tr></tbody></table></div>
 <hr>
 <h2>五、大3 参考答案（约 300 字，可直接背）</h2>
 <p><strong>题：四姑娘山日照金山，解释所涉及的光学现象。</strong></p>
@@ -221,6 +221,8 @@ document.addEventListener("DOMContentLoaded", function() {
 <li><strong>算完要回代验算</strong>：大2(2) 的 D=0.61 m 用比值 \((D+50)/D=1.5\) 当场可检；最后一行单位 mm 与 μm 要和前面对照。</li>
 <li><strong>下一步</strong>：模拟卷二～五 Sean 做完后，按相同方式批改。建议把这次选错的两个点（迈克尔逊光强、F-P 锐度）和大1 当作错题本新增项，一周后重做。</li>
 </ol>
+<h2>更正（12-01 17:18）</h2>
+<p>大5 题目未要求相位差，不扣分：大5 改为 18/20，总分 93/150。</p>
 
 </article>
 <p class="foot">进度仍保存在刷题表所在浏览器里；这份分析只是记录。</p>
