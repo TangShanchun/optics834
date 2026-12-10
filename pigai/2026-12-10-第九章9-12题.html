@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<title>第九章必做 9–12（红限条件与量子阈值）批改 2026-12-10</title>
+<style>
+:root{--ink:#1d2433;--sub:#5b6577;--line:#dfe3ea;--bg:#f4f6f9;--card:#fff;--pri:#1f3a5f;
+--g:#2e9d5b;--gbg:#e3f5ea;--a:#d98a00;--abg:#fff3d6;--r:#d64545;--rbg:#fde6e6;--n:#8a93a3;--nbg:#eef0f3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:16px;line-height:1.65}
+body{overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 56px}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:10px 0 10px;border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav a{display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 14px;border-radius:10px;text-decoration:none;
+  font-weight:600;font-size:15px;border:1px solid var(--line);background:#fff;color:var(--pri)}
+.nav a.primary{background:var(--pri);color:#fff;border-color:var(--pri)}
+.nav a:active{opacity:.85}
+h1.page{font-size:22px;margin:16px 0 4px;color:var(--pri);line-height:1.35}
+.meta{color:var(--sub);font-size:14px;margin:0 0 8px}
+article h1{font-size:22px;color:var(--pri);line-height:1.35;margin:18px 0 10px}
+article h2{font-size:19px;color:var(--pri);margin:28px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+article h2:first-child{border-top:0;padding-top:0}
+article h3{font-size:17px;margin:20px 0 8px;color:var(--ink)}
+article p{margin:0 0 12px}
+article ul,article ol{margin:0 0 14px;padding-left:1.4em}
+article li{margin:0 0 6px}
+article li>ul,article li>ol{margin:8px 0 4px}
+article hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+article strong{font-weight:650}
+article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9em;background:var(--nbg);padding:.1em .35em;border-radius:4px}
+article blockquote{margin:0 0 14px;padding:8px 14px;border-left:3px solid var(--pri);
+  background:#fff;border-radius:0 10px 10px 0;color:var(--sub)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.table-wrap table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.5}
+.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:left}
+.table-wrap thead th{background:#e8eef7;color:var(--pri);font-weight:650;white-space:nowrap;border-bottom:1px solid #cfd8e6}
+.table-wrap td:first-child{white-space:nowrap}
+.table-wrap tbody tr:last-child td{border-bottom:0}
+.table-wrap tbody tr:nth-child(even){background:#fafbfd}
+.katex{font-size:1.05em}
+.katex-display{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;max-width:100%;padding:4px 0}
+.cards{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+a.card{display:block;background:var(--card);border-radius:14px;padding:14px 16px;
+  text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.05);
+  border:1px solid transparent}
+a.card:active,a.card:focus-visible{border-color:var(--pri)}
+.card .when{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:6px}
+.card .date{font-size:18px;font-weight:700;color:var(--pri)}
+.card .dow{font-size:14px;color:var(--sub)}
+.card .sum{margin:0;font-size:15px;color:var(--ink);line-height:1.6}
+.empty{color:var(--sub);margin-top:24px}
+.foot{font-size:13px;color:var(--sub);text-align:center;margin-top:28px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function go() {
+    if (typeof renderMathInElement !== "function") { setTimeout(go, 50); return; }
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$$", right: "$$", display: true}
+      ],
+      throwOnError: false,
+      ignoredTags: ["script","noscript","style","textarea","pre","code"]
+    });
+  }
+  go();
+});
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <nav class="nav">
+    <a href="./">← 批改记录</a>
+    <a href="../">刷题表</a>
+  </nav>
+</header>
+<p class="meta">2026年12月10日 星期四</p>
+<article>
+<h1>第九章必做 9–12（红限条件与量子阈值）批改 2026-12-10</h1>
+<ul>
+<li><strong>范围</strong>：第九章必做9–12（红限条件与量子阈值），四题全对；第12题判据只需 A&lt;3.1 eV。</li>
+</ul>
+<h2>逐题</h2>
+<ul>
+<li>9（光学指导 自测选择13）：选 A、C ✓。思路：波长 红&gt;橙&gt;绿&gt;蓝&gt;紫，λ↓则hν↑，A 不变。正确。</li>
+<li>10（赵凯华 习§2-1）：λ₀=hc/A=1240/2.3=539.13 nm ✓；680 nm&gt;λ₀，频率低于红限，不发生光电效应 ✓。</li>
+<li>11（赵凯华 习§2-4）：10⁻¹⁹ J=1/1.602 eV，λ=1240×1.602≈1986 nm≈2.0 μm ✓（参考 hc/E=1.99×10⁻⁶ m）。</li>
+<li>12（赵凯华 思§2-4）：可见光 400–760 nm → 1.63–3.1 eV ✓；选钡、锂 ✓。
+  小瑕疵：判据应为 A &lt; hν_max=3.1 eV（功函数低于紫光光子能量即可被部分可见光激发），A 不必大于 1.63 eV；"位于区间内"的表述不严谨，结论正确。考试建议写"A&lt;3.1 eV，钽、钨、铝 A&gt;3.1 eV 不行"。</li>
+</ul>
+<h2>掌握度</h2>
+<ul>
+<li>掌握好：红限条件 λ₀=hc/A、hc=1240 eV·nm 速算、eV↔J 换算、可见光能量范围、颜色与波长排序。</li>
+<li>一般般：第12题判据的文字表述（只需 A&lt;hν_max）。</li>
+<li>无薄弱点。</li>
+</ul>
+<h2>估分</h2>
+<p>四题全对，按满分计；第12题若严格看判据表述最多扣1–2分。</p>
+<hr>
+<h2>卷面</h2>
+<p><img src="img/2026-12-10-ch9-9-12-1.jpg" alt="9–12 作答 第1页" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-10-ch9-9-12-2.jpg" alt="9–12 作答 第2页" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+
+</article>
+<p class="foot">进度仍保存在刷题表所在浏览器里；这份分析只是记录。</p>
+
+</div>
+</body>
+</html>
