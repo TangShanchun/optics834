@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<title>模拟冲刺试卷（六）批改 — 2026-12-13</title>
+<style>
+:root{--ink:#1d2433;--sub:#5b6577;--line:#dfe3ea;--bg:#f4f6f9;--card:#fff;--pri:#1f3a5f;
+--g:#2e9d5b;--gbg:#e3f5ea;--a:#d98a00;--abg:#fff3d6;--r:#d64545;--rbg:#fde6e6;--n:#8a93a3;--nbg:#eef0f3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:16px;line-height:1.65}
+body{overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 56px}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:10px 0 10px;border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav a{display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 14px;border-radius:10px;text-decoration:none;
+  font-weight:600;font-size:15px;border:1px solid var(--line);background:#fff;color:var(--pri)}
+.nav a.primary{background:var(--pri);color:#fff;border-color:var(--pri)}
+.nav a:active{opacity:.85}
+h1.page{font-size:22px;margin:16px 0 4px;color:var(--pri);line-height:1.35}
+.meta{color:var(--sub);font-size:14px;margin:0 0 8px}
+article h1{font-size:22px;color:var(--pri);line-height:1.35;margin:18px 0 10px}
+article h2{font-size:19px;color:var(--pri);margin:28px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+article h2:first-child{border-top:0;padding-top:0}
+article h3{font-size:17px;margin:20px 0 8px;color:var(--ink)}
+article p{margin:0 0 12px}
+article ul,article ol{margin:0 0 14px;padding-left:1.4em}
+article li{margin:0 0 6px}
+article li>ul,article li>ol{margin:8px 0 4px}
+article hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+article strong{font-weight:650}
+article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9em;background:var(--nbg);padding:.1em .35em;border-radius:4px}
+article blockquote{margin:0 0 14px;padding:8px 14px;border-left:3px solid var(--pri);
+  background:#fff;border-radius:0 10px 10px 0;color:var(--sub)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.table-wrap table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.5}
+.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:left}
+.table-wrap thead th{background:#e8eef7;color:var(--pri);font-weight:650;white-space:nowrap;border-bottom:1px solid #cfd8e6}
+.table-wrap td:first-child{white-space:nowrap}
+.table-wrap tbody tr:last-child td{border-bottom:0}
+.table-wrap tbody tr:nth-child(even){background:#fafbfd}
+.katex{font-size:1.05em}
+.katex-display{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;max-width:100%;padding:4px 0}
+.cards{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+a.card{display:block;background:var(--card);border-radius:14px;padding:14px 16px;
+  text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.05);
+  border:1px solid transparent}
+a.card:active,a.card:focus-visible{border-color:var(--pri)}
+.card .when{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:6px}
+.card .date{font-size:18px;font-weight:700;color:var(--pri)}
+.card .dow{font-size:14px;color:var(--sub)}
+.card .sum{margin:0;font-size:15px;color:var(--ink);line-height:1.6}
+.empty{color:var(--sub);margin-top:24px}
+.foot{font-size:13px;color:var(--sub);text-align:center;margin-top:28px}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function go() {
+    if (typeof renderMathInElement !== "function") { setTimeout(go, 50); return; }
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$$", right: "$$", display: true}
+      ],
+      throwOnError: false,
+      ignoredTags: ["script","noscript","style","textarea","pre","code"]
+    });
+  }
+  go();
+});
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <nav class="nav">
+    <a href="./">← 批改记录</a>
+    <a href="../">刷题表</a>
+  </nav>
+</header>
+<p class="meta">2026年12月13日 星期日</p>
+<article>
+<h1>模拟冲刺试卷（六）批改 — 2026-12-13</h1>
+<ul>
+<li><strong>范围</strong>：模拟卷（六）131/150（2h，选择 10 题全对）；扣分在大5 菲涅耳棱镜/全反射产生圆偏振（4/20）、大1 半波损失定义；参考答案大4 d≈53.7mm 有误，应为 28.5mm。</li>
+<li>用时：14:10–16:10，共 2 h。</li>
+</ul>
+<h2>估分：131 / 150</h2>
+<div class="table-wrap"><table><thead><tr><th>题</th><th>得分</th><th>说明</th></tr></thead><tbody><tr><td>选择 1–10</td><td>50/50</td><td>作答 CCCBB DBCAB，与答案完全一致，而且每题都在题旁写了判断理由</td></tr><tr><td>大1 简答</td><td>18/20</td><td>第①问半波损失的定义不准确，其余全对</td></tr><tr><td>大2 杨氏双缝</td><td>20/20</td><td>λ=400 nm，t=8 μm，全对</td></tr><tr><td>大3 偏振片 + λ/4</td><td>20/20</td><td>用振幅分解加相位差 3π/2 推出 I=I₀/4，过程完整</td></tr><tr><td>大4 两透镜</td><td>19/20</td><td>方程 d²−110d+2325=0 正确，d=55−10√7。√7 取 2.6 得到 29 mm，更精确是 28.5 mm，扣 1 分。<strong>参考答案写的 53.7 mm 是错的</strong>，Sean 的答案是对的（已写入勘误清单）</td></tr><tr><td>大5 菲涅耳棱镜</td><td>4/20</td><td>(1) 抓到了"调入射角，让几次全反射的相位差加起来等于 π/2"，但没说 45° 入射时 s、p 振幅相等 → 约 4 分。(2) 写了"是的"，答案是"不一定"，原因也没写 → 0 分。(3) 没写 → 0 分</td></tr></tbody></table></div>
+<h2>逐题要点</h2>
+<ul>
+<li><strong>大1①</strong>：他写成"透射……产生半个波长的位移"。正确的说法是：光从光疏介质射向光密介质，在界面<strong>反射</strong>时，反射光的相位突变 π，相当于多走（或少走）半个波长。"为什么薄膜干涉要考虑它"答对了（会影响光程差）。②③④ 都对：牛顿环内疏外密、中心级次最低，F-P 条纹细锐、分辨本领高；λ/4 波片产生 π/2 相位差，λ/2 波片改变振动方向；光电效应讲了截止频率、瞬时性、初动能由频率和逸出功决定三点。</li>
+<li><strong>大4</strong>：第一次成像算出放大率"=0"多余，但不扣分。81 mm 大于 65 mm 舍去，这个判断对。</li>
+<li><strong>大5</strong>：(2) 圆偏振光的充要条件是两个正交分量振幅相等、相位差 π/2。产生 π/2 不一定要靠全反射，λ/4 波片也行，所以答"不一定"。(3) 入射面夹角 25° 时 s、p 振幅不相等，不论相位差是多少都得不到圆偏振光，一般得到椭圆偏振光，特殊相位下得到线偏振光。</li>
+</ul>
+<h2>掌握程度</h2>
+<div class="table-wrap"><table><thead><tr><th>档</th><th>知识点</th><th>证据</th></tr></thead><tbody><tr><td>掌握好</td><td>杨氏双缝（条纹间距、插入薄片后的条纹移动）</td><td>大2 满分，选7 对</td></tr><tr><td>掌握好</td><td>偏振片 + λ/4 波片的振幅、相位分析</td><td>大3 满分，选2、选3 对</td></tr><tr><td>掌握好</td><td>两薄透镜逐次成像</td><td>大4 方程和取舍都对</td></tr><tr><td>掌握好</td><td>薄膜干涉、迈克耳孙、F-P 的基本特点</td><td>选8、9、10 对</td></tr><tr><td>掌握好</td><td>光电效应</td><td>大1④ 三点齐全</td></tr><tr><td>一般般</td><td>半波损失的定义</td><td>大1① 说成"透射"，没讲光疏→光密</td></tr><tr><td>模糊</td><td>全反射产生圆偏振光的条件（振幅相等 + 相位差 π/2）、菲涅耳棱镜</td><td>大5 只答对一半的第(1)问，(2) 答错，(3) 空白。和 2026 真题模考大5 是同一个薄弱点</td></tr><tr><td>薄弱</td><td>无</td><td></td></tr></tbody></table></div>
+<h2>总评</h2>
+<p>基础题几乎全拿满。唯一明显的失分是大5（菲涅耳棱镜和全反射相位差），这是连续两套卷都暴露出来的同一个点，值得在考前专门弄清楚。</p>
+<h2>作答照片</h2>
+<p><img src="img/2026-12-13-moni6-1.jpg" alt="试卷p11_选择1-7" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-2.jpg" alt="答题纸p6_大5" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-3.jpg" alt="答题纸p5_大4" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-4.jpg" alt="答题纸p4_大3" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-5.jpg" alt="答题纸p3_大2" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-6.jpg" alt="答题纸p2_选择答案与大1" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+<p><img src="img/2026-12-13-moni6-7.jpg" alt="试卷p12_选择8-10与大题题干" loading="lazy" style="max-width:100%;height:auto;display:block;margin:0.5em 0"></p>
+
+</article>
+<p class="foot">进度仍保存在刷题表所在浏览器里；这份分析只是记录。</p>
+
+</div>
+</body>
+</html>
